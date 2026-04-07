@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BAPE Hoodie | Website Info</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background: #f4f4f5;
+      color: #111827;
+    }
+
+    header{
+      background: white;
+      padding: 18px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1{
+      font-size: 22px;
+      color: #16a34a;
+      letter-spacing: 2px;
+    }
+
+    nav a{
+      text-decoration: none;
+      margin-left: 18px;
+      color: #111827;
+      font-weight: bold;
+      font-size: 14px;
+      transition: 0.2s;
+    }
+
+    nav a:hover{
+      color: #16a34a;
+    }
+
+    .hero{
+      background: linear-gradient(to right, #16a34a, #22c55e);
+      padding: 60px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    .hero h2{
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p{
+      max-width: 700px;
+      margin: auto;
+      font-size: 15px;
+      line-height: 1.7;
+      opacity: 0.95;
+    }
+
+    .container{
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .title{
+      font-size: 24px;
+      margin-bottom: 15px;
+      border-left: 6px solid #16a34a;
+      padding-left: 12px;
+    }
+
+    .box{
+      background: white;
+      padding: 22px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      margin-bottom: 30px;
+      line-height: 1.8;
+      color: #374151;
+    }
+
+    .grid{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .card{
+      background: white;
+      padding: 18px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    .card:hover{
+      transform: translateY(-7px);
+      border: 2px solid #16a34a;
+    }
+
+    .card img{
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+
+    .card h3{
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: #111827;
+    }
+
+    .card p{
+      font-size: 14px;
+      color: #4b5563;
+      line-height: 1.6;
+    }
+
+    .btn{
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 18px;
+      background: #16a34a;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .btn:hover{
+      background: #15803d;
+    }
+
+    footer{
+      text-align: center;
+      padding: 20px;
+      background: white;
+      border-top: 1px solid #e5e7eb;
+      color: #6b7280;
+      font-size: 13px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px){
+      header{
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .hero h2{
+        font-size: 28px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>BAPE INFO</h1>
+    <nav>
+      <a href="#tentang">Tentang</a>
+      <a href="#produk">Produk</a>
+      <a href="#fakta">Fakta</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>BAPE Hoodie Streetwear Jepang</h2>
+    <p>
+      BAPE (A Bathing Ape) adalah brand streetwear terkenal dari Jepang.
+      Website ini membahas sejarah singkat, produk hoodie ikonik, dan fakta menarik tentang BAPE.
+    </p>
+  </section>
+
+  <div class="container">
+
+    <h2 class="title" id="tentang">Tentang BAPE</h2>
+    <div class="box">
+      <p>
+        <b>BAPE</b> (A Bathing Ape) adalah brand streetwear asal Jepang yang berdiri tahun <b>1993</b>
+        dan didirikan oleh <b>Nigo</b>. Brand ini terkenal karena desain yang unik, warna berani,
+        dan produk yang sering dibuat terbatas (limited).
+      </p>
+      <p>
+        Hoodie BAPE memiliki ciri khas seperti motif <b>camo</b>, logo <b>Ape Head</b>, dan produk ikonik
+        seperti <b>Shark Hoodie</b>. Karena desainnya hype, BAPE sering jadi simbol fashion streetwear.
+      </p>
+    </div>
+
+    <h2 class="title" id="produk">Produk Hoodie Populer</h2>
+    <div class="grid">
+
+      <div class="card">
+        <img src="https://eu.bape.com/cdn/shop/files/001ZPK803003_BLU_A.jpg?v=1735039312&width=1200" alt="BAPE Shark Hoodie">
+        <h3>BAPE Shark Hoodie</h3>
+        <p>Produk paling terkenal dengan desain hiu pada bagian hood.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBPRwDFKLb3WL05Mkw0ime-tz6UzrY-spAI6wbeET4fA&s=10" alt="BAPE Camo Hoodie">
+        <h3>BAPE Camo Hoodie</h3>
+        <p>Motif camouflage khas BAPE yang terlihat unik dan premium.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcrnImG5FFPn4PbOeFDgi0cK3spcmzJoDwE_1nY_1obUuaB8TVAgaPsxXg&s=10" alt="BAPE Logo Hoodie">
+        <h3>BAPE Logo Hoodie</h3>
+        <p>Hoodie lebih simple dengan logo BAPE besar di bagian depan.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTuYiHrz_Vrhjv8Djqu1O_pUT36Zap516pwk--hm-QAHkmErKYOWcwQ9os&s=10" alt="BAPE Collab Hoodie">
+        <h3>BAPE Collaboration</h3>
+        <p>Produk kolaborasi limited edition dengan brand atau karakter terkenal.</p>
+      </div>
+
+    </div>
+
+    <h2 class="title" id="fakta" style="margin-top:40px;">Fakta Menarik</h2>
+    <div class="box">
+      <p>✔ BAPE terkenal karena produknya sering limited edition.</p>
+      <p>✔ Shark Hoodie adalah produk paling ikonik di dunia streetwear.</p>
+      <p>✔ BAPE sering collab dengan Adidas, Marvel, dan anime populer.</p>
+      <p>✔ Harga hoodie BAPE original bisa jutaan rupiah tergantung seri.</p>
+    </div>
+
+    <h2 class="title" id="kontak">Kontak</h2>
+    <div class="box">
+      <p>📧 Email: bapeinfo@gmail.com</p>
+      <p>📱 WhatsApp: 08xx-xxxx-xxxx</p>
+      <p>📍 Lokasi: Bandung, Indonesia</p>
+      <a class="btn" href="#tentang">Kembali ke Atas</a>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 BAPE INFO | Website Hoodie Streetwear
+  </footer>
+
+</body>
+</html>
